@@ -1,0 +1,25 @@
+{
+    "perfil_busqueda": {
+        "nombre": "Contador Senior",
+        "descripcion": "Contador con 3 años de experiencia y estudios de posgrado",
+        "palabras_clave": [
+            "contabilidad", "impuestos", "estados financieros", 
+            "auditoría", "nif", "nic", "sap", "erp"
+        ],
+        "requisitos": {
+            "experiencia_minima": 3,
+            "educacion": ["doctorado", "especializacion", "maestria"],
+            "habilidades_tecnicas": ["excel", "quickBooks", "sap", "blockchain", "PowerBI"]
+        },
+        "pesos": {
+            "experiencia": 0.5,
+            "educacion": 0.5,
+            "habilidades": 0.1
+        }
+    },
+    "config_sistema": {
+        "modelo_embedding": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "modelo_ner": "es_core_news_sm",
+        "umbral_aceptacion": 0.6
+    }
+}

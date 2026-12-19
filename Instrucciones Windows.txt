@@ -1,0 +1,140 @@
+MANUAL COMPLETO DE INSTALACIÓN PARA WINDOWS
+
+📋 GUÍA PASO A PASO PARA USUARIOS WINDOWS
+
+----------------------------------------------------------------------------------------------
+
+PASO 1: INSTALAR PYTHON (Si no lo tienes instalado)
+
+Descargar Python:
+Abre tu navegador y ve a: https://www.python.org/downloads/
+Haz clic en el botón amarillo "Download Python 3.13" (o la versión más reciente)
+Guarda el archivo de instalación en tu computadora
+
+Instalar Python:
+Haz doble clic en el archivo descargado
+En la primera ventana, MARCA la casilla "Add Python to PATH" (ES MUY IMPORTANTE)
+Haz clic en "Install Now"
+
+Espera a que termine la instalación
+Cierra el instalador cuando finalice
+
+Verificar que Python se instaló correctamente:
+Presiona las teclas Windows + R
+Escribe cmd y presiona Enter
+En la ventana negra que aparece, escribe: python --version
+Debe mostrar algo como: Python 3.13.1
+
+----------------------------------------------------------------------------------------------
+
+PASO 2: PREPARAR LOS ARCHIVOS DEL PROYECTO
+
+Extraer el archivo ZIP:
+Busca el archivo ZIP del proyecto en tu computadora
+Haz clic derecho sobre el archivo ZIP
+Selecciona "Extraer todo..."
+
+Elige una carpeta fácil de encontrar, por ejemplo:
+C:\sistema_matching_cvs\
+
+O en el Escritorio: C:\Users\[TuNombre]\Desktop\sistema_matching_cvs\
+Haz clic en "Extraer"
+
+Verificar que los archivos estén correctos:
+Abre la carpeta donde extrajiste los archivos
+
+Debes ver estos archivos:
+✅ config.json
+
+✅ ejecutar.py
+
+✅ procesador.py
+
+✅ embedding.py
+
+✅ comparador.py
+
+✅ requirements.txt
+
+✅ setup.py
+
+✅ ejecutar_windows.bat (archivo para ejecutar fácilmente)
+
+----------------------------------------------------------------------------------------------
+
+PASO 3: INSTALACIÓN AUTOMÁTICA DEL SISTEMA
+
+Abrir el Símbolo del sistema (Command Prompt):
+Presiona Windows + R
+Escribe cmd y presiona Enter
+Navegar a la carpeta del proyecto:
+
+En la ventana negra, escribe (ajusta la ruta si es necesario):
+
+cmd:
+cd C:\sistema_matching_cvs
+Ejecutar el instalador:
+
+Escribe este comando y presiona Enter:
+
+cmd
+python setup.py
+Esperar a que termine la instalación:
+
+
+⏰ Esto tomará entre 5-15 minutos
+
+📥 Descargará aproximadamente 500MB de modelos de inteligencia artificial
+
+🔧 Creará todo el entorno necesario automáticamente
+
+❌ NO cierres la ventana hasta que el proceso termine completamente
+
+----------------------------------------------------------------------------------------------
+
+PASO 4: PREPARAR TUS HOJAS DE VIDA
+Colocar tus CVs en la carpeta correcta:
+
+Abre la carpeta del proyecto: C:\sistema_matching_cvs\datos\cvs\
+Copia tus archivos de hoja de vida aquí
+Formatos aceptados: PDF y DOCX
+Puedes arrastrar y soltar los archivos directamente a esta carpeta
+
+Verificar que los CVs estén en su lugar:
+
+Debes poder ver tus archivos, por ejemplo:
+
+hoja1.pdf
+
+curriculum.docx
+
+CV_contador.pdf
+
+etc.
+
+----------------------------------------------------------------------------------------------
+
+PASO 5: EJECUTAR EL SISTEMA 
+
+Usar el archivo automático
+
+Simplemente haz DOBLE CLIC en el archivo: ejecutar_windows.bat
+
+El sistema se ejecutará automáticamente y te mostrará los resultados
+
+----------------------------------------------------------------------------------------------
+
+📝 NOTA IMPORTANTE: COMANDO MANUAL ALTERNATIVO
+
+Si el archivo .bat falla por cualquier razón, puedes ejecutar el sistema manualmente con estos comandos:
+
+Método 1: Comandos paso a paso
+
+en cmd
+
+cd C:\sistema_matching_cvs
+entorno\Scripts\activate
+python ejecutar.py
+
+
+----------------------------------------------------------------------------------------------

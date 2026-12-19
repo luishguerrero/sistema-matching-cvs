@@ -1,0 +1,101 @@
+🐧 MANUAL COMPLETO DE INSTALACIÓN Y USO EN LINUX
+
+📋 INSTRUCCIONES PASO A PASO PARA LINUX
+
+----------------------------------------------------------------------------------------------
+PRERREQUISITOS: Verificar Python
+
+# Verificar si Python 3.8+ está instalado
+python3 --version
+
+# Si no está instalado, instalar Python:
+
+# Ubuntu/Debian:
+sudo apt update && sudo apt install python3 python3-pip python3-venv
+
+# CentOS/RHEL/Fedora:
+sudo dnf install python3 python3-pip
+
+# o
+sudo yum install python3 python3-pip
+
+----------------------------------------------------------------------------------------------
+
+PASO 1: PREPARAR EL PROYECTO
+
+# Extraer el ZIP del proyecto en la ubicación deseada
+
+# Por ejemplo, en el home:
+cd ~
+unzip sistema_matching_cvs.zip
+
+# O en otra ubicación:
+cd /ruta/deseada
+unzip sistema_matching_cvs.zip
+
+----------------------------------------------------------------------------------------------
+
+PASO 2: INSTALACIÓN AUTOMÁTICA
+
+# Navegar a la carpeta del proyecto
+cd sistema_matching_cvs
+
+# Ejecutar el instalador (puede tomar 5-15 minutos)
+python3 setup.py
+
+# Esto hará automáticamente:
+# ✅ Crear entorno virtual en 'entorno/'
+# ✅ Descargar modelos de IA (~500MB)
+# ✅ Instalar todas las dependencias Python
+# ✅ Verificar que todo funcione correctamente
+
+----------------------------------------------------------------------------------------------
+
+PASO 3: CONFIGURAR TUS HOJAS DE VIDA
+
+# Colocar tus CVs en la carpeta correspondiente
+
+# Verificar que los archivos estén en su lugar
+ls -la ~/sistema_matching_cvs/datos/cvs/
+
+----------------------------------------------------------------------------------------------
+
+🚀 EJECUCIÓN DEL SISTEMA
+
+
+MÉTODO PRINCIPAL: SCRIPT AUTOMÁTICO 
+
+# Navegar al directorio del proyecto
+cd ~/sistema_matching_cvs
+
+# Dar permisos de ejecución al script (solo primera vez)
+chmod +x ejecutar_sistema.sh
+
+# ejecutar en la misma carpeta este comando:
+sed -i -e 's/\r$//' ejecutar_linux.sh
+
+# Ejecutar el sistema
+./ejecutar_sistema.sh
+
+----------------------------------------------------------------------------------------------
+
+📝 NOTA IMPORTANTE: COMANDO MANUAL ALTERNATIVO
+
+
+Si el script .sh falla por cualquier razón, puedes ejecutar el sistema manualmente con este comando:
+
+
+cd ~/sistema_matching_cvs && source entorno/bin/activate && entorno/bin/python ejecutar.py && cat datos/resultados/mejor_candidato.txt
+
+----------------------------------------------------------------------------------------------
+
+ O paso a paso:
+
+bash
+cd ~/sistema_matching_cvs
+source entorno/bin/activate
+entorno/bin/python ejecutar.py
+cat datos/resultados/mejor_candidato.txt
+
+
+----------------------------------------------------------------------------------------------
