@@ -4,15 +4,12 @@ echo    SISTEMA DE MATCHING - PALOVERDE.IN
 echo ========================================
 echo.
 
-REM Activar entorno virtual
 echo [1/3] Activando entorno virtual...
 call entorno\Scripts\activate.bat
 
-REM Ejecutar el sistema
 echo [2/3] Ejecutando analisis de CVs...
 python ejecutar.py
 
-REM Mostrar resultados
 echo [3/3] Mostrando resultados...
 echo.
 echo ========== MEJOR CANDIDATO ==========

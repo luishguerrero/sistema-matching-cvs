@@ -1,16 +1,13 @@
-# Procesamiento de documentos
 pdfplumber==0.10.3
 python-docx==1.1.0
 pypdf2==3.0.1
 
-# Modelos y ML - VERSIONES COMPATIBLES CON PYTHON 3.13
 torch>=2.2.0 --index-url https://download.pytorch.org/whl/cpu
 transformers>=4.37.0
 sentence-transformers>=2.7.0
 scikit-learn>=1.4.0
 spacy>=3.7.0
 
-# Utilidades
 numpy>=1.26.0
 pandas>=2.2.0
 tqdm>=4.66.0

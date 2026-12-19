@@ -3,23 +3,55 @@
         "nombre": "Contador Senior",
         "descripcion": "Contador con 3 años de experiencia y estudios de posgrado",
         "palabras_clave": [
-            "contabilidad", "impuestos", "estados financieros", 
-            "auditoría", "nif", "nic", "sap", "erp"
+            "contabilidad",
+            "impuestos",
+            "estados financieros",
+            "auditoría",
+            "nif",
+            "nic",
+            "sap",
+            "erp"
         ],
         "requisitos": {
             "experiencia_minima": 3,
-            "educacion": ["doctorado", "especializacion", "maestria"],
-            "habilidades_tecnicas": ["excel", "quickBooks", "sap", "blockchain", "PowerBI"]
+            "educacion": [
+                "doctorado",
+                "especializacion",
+                "maestria"
+            ],
+            "habilidades_tecnicas": [
+                "Excel",
+                "QuickBooks",
+                "SAP",
+                "Blockchain",
+                "PowerBI"
+            ],
+            "habilidades_minimas": 2
         },
         "pesos": {
-            "experiencia": 0.5,
-            "educacion": 0.5,
-            "habilidades": 0.1
-        }
+            "experiencia": 0.3,
+            "educacion": 0.25,
+            "habilidades": 0.25,
+            "semantico": 0.2
+        },
+        "requisitos_excluyentes": [
+            "experiencia",
+            "educacion",
+            "habilidades"
+        ]
     },
     "config_sistema": {
         "modelo_embedding": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
         "modelo_ner": "es_core_news_sm",
         "umbral_aceptacion": 0.6
+    },
+    "rag": {
+        "activo": true,
+        "url_ollama": "http://localhost:11434",
+        "modelo_llm": "qwen3.8:27b",
+        "top_candidatos": 3,
+        "fragmentos_por_consulta": 2,
+        "max_fragmentos": 8,
+        "temperatura": 0.2
     }
 }
